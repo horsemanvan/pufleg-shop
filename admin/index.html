@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dashboard | Pufleg Admin</title>
+<meta name="description" content="Pufleg admin dashboard." />
+<link rel="icon" href="/pufleg-shop/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/pufleg-shop/assets/styles.css" />
+</head>
+<body class="pf page-admin">
+<a class="skip" href="#main">Skip to content</a>
+
+
+<div class="adm-shell">
+  
+  <aside class="adm-side">
+    <a class="adm-logo" href="/pufleg-shop/admin/"><span class="logo-365">365</span><span class="logo-canvas">Canvas</span><span class="adm-tag">Admin</span></a>
+    <nav class="adm-nav" aria-label="Dashboard sections">
+      <button type="button" class="adm-nav-link is-active" data-panel="overview"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="m4 7 8 4 8-4"/><path d="M12 11v10"/></svg><span>Overview</span></button><button type="button" class="adm-nav-link" data-panel="products"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Products</span></button><button type="button" class="adm-nav-link" data-panel="orders"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg><span>Orders</span></button><button type="button" class="adm-nav-link" data-panel="designs"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg><span>Designs</span></button><button type="button" class="adm-nav-link" data-panel="categories"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Categories</span></button><button type="button" class="adm-nav-link" data-panel="settings"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg><span>Settings</span></button>
+    </nav>
+    <a class="adm-store-link" href="/pufleg-shop/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>View store</span></a>
+  </aside>
+  <main id="main" class="adm-main">
+    <div class="adm-topbar">
+      <button type="button" class="icon-btn adm-menu-btn" data-adm-menu aria-label="Sections"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <span class="adm-topbar-title" data-topbar-title>Overview</span>
+    </div>
+    
+  <section class="adm-panel is-active" data-panel-view="overview">
+    <div class="adm-panel-head"><h1>Overview</h1><p>A snapshot of your print-on-demand store.</p></div>
+    <div class="adm-stats">
+      <div class="adm-stat"><span class="adm-stat-label">Products</span><b data-stat="products">0</b><small>in catalog</small></div>
+      <div class="adm-stat"><span class="adm-stat-label">Orders</span><b data-stat="orders">0</b><small>all time</small></div>
+      <div class="adm-stat"><span class="adm-stat-label">Revenue</span><b data-stat="revenue">$0</b><small>from orders</small></div>
+      <div class="adm-stat"><span class="adm-stat-label">In cart now</span><b data-stat="cart">0</b><small>items pending</small></div>
+    </div>
+    <div class="adm-two">
+      <div class="adm-card">
+        <h2>Recent orders</h2>
+        <div data-recent-orders class="adm-recent"><p class="adm-empty">No orders yet. Orders placed from the store cart will appear here.</p></div>
+      </div>
+      <div class="adm-card">
+        <h2>Catalog by category</h2>
+        <div data-cat-breakdown class="adm-bars"></div>
+      </div>
+    </div>
+  </section>
+    
+  <section class="adm-panel" data-panel-view="products" hidden>
+    <div class="adm-panel-head">
+      <div><h1>Products</h1><p>Add, edit and remove the canvases you sell.</p></div>
+      <button type="button" class="btn btn-accent" data-add-product>+ Add product</button>
+    </div>
+    <form class="adm-form" data-product-form hidden>
+      <h2 data-form-title>Add product</h2>
+      <input type="hidden" data-field="id" />
+      <div class="adm-form-grid">
+        <label>Name<input type="text" data-field="name" required /></label>
+        <label>SKU<input type="text" data-field="sku" /></label>
+        <label>Category<select data-field="category"><option>Christmas Gifts</option><option>Wall Art</option><option>Designs</option></select></label>
+        <label>Price (USD)<input type="number" step="0.01" min="0" data-field="price" required /></label>
+        <label>Status<select data-field="status"><option>Active</option><option>Draft</option><option>Hidden</option></select></label>
+      </div>
+      <div class="adm-form-actions">
+        <button type="submit" class="btn btn-accent">Save product</button>
+        <button type="button" class="btn btn-outline" data-cancel-product>Cancel</button>
+      </div>
+    </form>
+    <div class="adm-table-wrap">
+      <table class="adm-table">
+        <thead><tr><th>Name</th><th>SKU</th><th>Category</th><th>Price</th><th>Status</th><th></th></tr></thead>
+        <tbody data-product-rows></tbody>
+      </table>
+    </div>
+  </section>
+    
+  <section class="adm-panel" data-panel-view="orders" hidden>
+    <div class="adm-panel-head">
+      <div><h1>Orders</h1><p>Orders customers place from the store cart.</p></div>
+      <button type="button" class="btn btn-outline" data-import-cart>Capture current cart as order</button>
+    </div>
+    <div class="adm-table-wrap">
+      <table class="adm-table">
+        <thead><tr><th>Order</th><th>Items</th><th>Total</th><th>Status</th><th></th></tr></thead>
+        <tbody data-order-rows><tr><td colspan="5" class="adm-empty">No orders yet.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+    
+  <section class="adm-panel" data-panel-view="designs" hidden>
+    <div class="adm-panel-head"><div><h1>Designs</h1><p>Turn customizable design templates on or off for the customizer.</p></div></div>
+    <div class="adm-design-grid" data-design-grid></div>
+  </section>
+    
+  <section class="adm-panel" data-panel-view="categories" hidden>
+    <div class="adm-panel-head">
+      <div><h1>Categories</h1><p>The collections shown in the store menu.</p></div>
+      <form class="adm-inline-form" data-cat-form>
+        <input type="text" placeholder="New category name" data-cat-input required />
+        <button type="submit" class="btn btn-accent">Add</button>
+      </form>
+    </div>
+    <ul class="adm-cat-list" data-cat-list></ul>
+  </section>
+    
+  <section class="adm-panel" data-panel-view="settings" hidden>
+    <div class="adm-panel-head"><div><h1>Settings</h1><p>Store basics used across the dashboard.</p></div></div>
+    <form class="adm-form adm-settings" data-settings-form>
+      <div class="adm-form-grid">
+        <label>Store name<input type="text" data-setting="storeName" value="Pufleg" /></label>
+        <label>Currency<select data-setting="currency"><option>USD $</option><option>EUR €</option><option>GBP £</option></select></label>
+        <label>Support email<input type="email" data-setting="email" placeholder="help@yourstore.com" /></label>
+        <label>Free shipping over<input type="number" step="1" min="0" data-setting="freeShip" value="0" /></label>
+      </div>
+      <div class="adm-form-actions">
+        <button type="submit" class="btn btn-accent">Save settings</button>
+        <button type="button" class="btn btn-outline" data-reset-data>Reset demo data</button>
+      </div>
+      <p class="adm-saved-note" data-settings-saved hidden>Saved.</p>
+    </form>
+  </section>
+  </main>
+</div>
+<script id="adm-seed" type="application/json">{"products":[{"id":"p1","sku":"CNV-1001","name":"Santa‘s Wish List Personalized Family Canvas Art","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p2","sku":"CNV-1002","name":"Classic Hollywood Portrait: Custom Oil Painting From Your Photo","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p3","sku":"CNV-1003","name":"Spirit Animal Portrait: Custom Oil Painting From Your Photo","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p4","sku":"CNV-1004","name":"Our First Christmas Together Custom Photo Newspaper Canvas","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p5","sku":"CNV-1005","name":"Personalised Christmas Stocking Print Canvas Print","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p6","sku":"CNV-1006","name":"1St Christmas As Daddy Photo Collage Custom Canvas Print","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p7","sku":"CNV-1007","name":"Funny Wash Your Hands Christmas Bathroom Canvas Art","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p8","sku":"CNV-1008","name":"Christmas Sheet Music Canvas Print","category":"Christmas Gifts","price":59.95,"status":"Active"},{"id":"p9","sku":"CNV-1009","name":"Out of Egypt","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p10","sku":"CNV-1010","name":"Good Tidings of Great Joy","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p11","sku":"CNV-1011","name":"They Saw the Young Child","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p12","sku":"CNV-1012","name":"Pondered in Her Heart","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p13","sku":"CNV-1013","name":"Merry Christmas Tree Gifts","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p14","sku":"CNV-1014","name":"Sparkling Merry Bright","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p15","sku":"CNV-1015","name":"Magical Pink Snow Globe","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p16","sku":"CNV-1016","name":"Cheers Champagne Celebration","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p17","sku":"CNV-1017","name":"Minimalist Christmas Joy","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p18","sku":"CNV-1018","name":"Festive Cowboy Boots","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p19","sku":"CNV-1019","name":"Winter Train Village Lights","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p20","sku":"CNV-1020","name":"Ho Ho Ho Christmas Lights","category":"Wall Art","price":49.95,"status":"Active"},{"id":"p21","sku":"CNV-1021","name":"Custom Photo Canvas","category":"Designs","price":49.95,"status":"Active"},{"id":"p22","sku":"CNV-1022","name":"Song Lyrics","category":"Designs","price":49.95,"status":"Active"},{"id":"p23","sku":"CNV-1023","name":"Star Map","category":"Designs","price":49.95,"status":"Active"},{"id":"p24","sku":"CNV-1024","name":"Custom Map","category":"Designs","price":49.95,"status":"Active"},{"id":"p25","sku":"CNV-1025","name":"Photo Collage","category":"Designs","price":49.95,"status":"Active"},{"id":"p26","sku":"CNV-1026","name":"Heart-Shaped","category":"Designs","price":49.95,"status":"Active"},{"id":"p27","sku":"CNV-1027","name":"Black & White","category":"Designs","price":49.95,"status":"Active"},{"id":"p28","sku":"CNV-1028","name":"Christian","category":"Designs","price":49.95,"status":"Active"}],"designs":[{"id":"d1","title":"Custom Photo Canvas","sub":"Upload any photo","enabled":true},{"id":"d2","title":"Song Lyrics","sub":"Your song, names & date","enabled":true},{"id":"d3","title":"Star Map","sub":"The night sky on your date","enabled":true},{"id":"d4","title":"Custom Map","sub":"Where your story happened","enabled":true},{"id":"d5","title":"Photo Collage","sub":"Your favorite photos together","enabled":true},{"id":"d6","title":"Heart-Shaped","sub":"Your song or photo in a heart","enabled":true},{"id":"d7","title":"Black & White","sub":"Timeless monochrome designs","enabled":true},{"id":"d8","title":"Christian","sub":"Faith, verses & prayers","enabled":true}],"categories":["Christmas Gifts","Wall Art","Designs"]}</script>
+
+<script src="/pufleg-shop/assets/app.js" defer></script>
+</body>
+</html>
