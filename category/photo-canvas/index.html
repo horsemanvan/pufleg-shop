@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Photo Canvas | pufleg</title>
+<meta name="description" content="Your favourite photo, on the wall. Upload any photo, add a caption and a date, and choose how the edges are finished." />
+<link rel="icon" href="/pufleg-shop/assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Caveat:wght@400;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Great+Vibes&amp;family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;600&amp;family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/pufleg-shop/assets/styles.css" />
+<link rel="stylesheet" href="/pufleg-shop/assets/pufleg.css" />
+<link rel="stylesheet" href="/pufleg-shop/assets/pf-ui.css" />
+</head>
+<body class="pg page-category">
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announcement"><span>Free preview before you pay · Free delivery over €50 · Ships in 3–5 days</span></div>
+<header class="site-header" data-header>
+  <div class="header-main">
+    <a class="pg-logo" href="/pufleg-shop/" aria-label="pufleg home"><span class="pg-logo-word">pufleg</span><span class="pg-logo-dot" aria-hidden="true"></span></a>
+    <div class="header-actions">
+      <div class="action-wrap">
+        <button class="action" type="button" data-help-btn aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg><span>Help</span></button>
+        
+<div class="help-menu" data-help-menu hidden>
+  <a href="#" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="m4 7 8 4 8-4"/><path d="M12 11v10"/></svg><span>Track your order</span></a>
+  <a href="/pufleg-shop/pages/shipping-information/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg><span>Shipping &amp; returns</span></a>
+  <a href="/pufleg-shop/pages/faq/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg><span>FAQ</span></a>
+  <a href="/pufleg-shop/pages/contact/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 6h16v10H9l-4 3V6z"/></svg><span>Contact us</span></a>
+</div>
+      </div>
+      <a href="/pufleg-shop/account/" class="action"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg><span>Account</span></a>
+      <a href="/pufleg-shop/pages/saved/" class="action"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg><span>Saved designs</span></a>
+      <a href="/pufleg-shop/cart/" class="action action-cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Cart</span><b class="cart-count" data-cart-count hidden>0</b></a>
+    </div>
+    <div class="header-actions-mobile">
+      <a href="/pufleg-shop/pages/saved/" class="icon-btn" aria-label="Saved"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></a>
+      <a href="/pufleg-shop/cart/" class="icon-btn" aria-label="Cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b class="cart-count cart-count-m" data-cart-count hidden>0</b></a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="menu" aria-expanded="false" aria-controls="m-drawer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="site-nav pg-navrow" aria-label="Products"><div class="container pg-nav"><a class="pg-nav-link" href="/pufleg-shop/category/photo-canvas/">Photo canvas</a><a class="pg-nav-link" href="/pufleg-shop/category/song-lyrics/">Song lyrics</a><a class="pg-nav-link" href="/pufleg-shop/category/star-map/">Star maps</a><a class="pg-nav-link" href="/pufleg-shop/category/custom-map/">City maps</a><a class="pg-nav-link" href="/pufleg-shop/category/photo-collage/">Collages</a><a class="pg-nav-link" href="/pufleg-shop/category/soundwave/">Soundwaves</a><a class="pg-nav-link" href="/pufleg-shop/category/pet-portrait/">Pets</a><a class="pg-nav-link" href="/pufleg-shop/category/ready-made/">Ready-made</a><a class="pg-nav-link pg-nav-strong" href="/pufleg-shop/gallery/">Templates</a></div></nav>
+</header>
+
+<div class="m-drawer" id="m-drawer" role="dialog" aria-modal="true" aria-label="Menu" data-drawer hidden>
+  <div class="m-drawer-backdrop" data-drawer-close></div>
+  <div class="m-drawer-panel">
+    <div class="m-drawer-top">
+      <button class="icon-btn" type="button" data-drawer-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <a class="pg-logo" href="/pufleg-shop/" aria-label="pufleg home"><span class="pg-logo-word">pufleg</span><span class="pg-logo-dot" aria-hidden="true"></span></a>
+    </div>
+    <div class="m-nav">
+      <a class="m-nav-link" href="/pufleg-shop/category/photo-canvas/">Photo canvas</a><a class="m-nav-link" href="/pufleg-shop/category/song-lyrics/">Song lyrics</a><a class="m-nav-link" href="/pufleg-shop/category/star-map/">Star maps</a><a class="m-nav-link" href="/pufleg-shop/category/custom-map/">City maps</a><a class="m-nav-link" href="/pufleg-shop/category/photo-collage/">Collages</a><a class="m-nav-link" href="/pufleg-shop/category/soundwave/">Soundwaves</a><a class="m-nav-link" href="/pufleg-shop/category/pet-portrait/">Pets</a><a class="m-nav-link" href="/pufleg-shop/category/ready-made/">Ready-made</a><a class="m-nav-link" href="/pufleg-shop/gallery/">Templates</a>
+    </div>
+    <div class="m-drawer-foot">
+      <a href="/pufleg-shop/account/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg><span>Account</span></a>
+      <a href="/pufleg-shop/pages/saved/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg><span>Saved</span></a>
+      <a href="/pufleg-shop/pages/contact/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 6h16v10H9l-4 3V6z"/></svg><span>Help &amp; contact</span></a>
+    </div>
+  </div>
+</div>
+<main id="main">
+<section class="pg-cat">
+  <div class="container">
+    <nav class="crumbs"><a href="/pufleg-shop/">Home</a><span>/</span><b>Photo Canvas</b></nav>
+    <header class="pg-cat-hero">
+      <div>
+        <span class="pg-eyebrow">Pick a template, then make it yours</span>
+        <h1>Photo Canvas</h1>
+        <p>Your favourite photo, on the wall. Upload any photo, add a caption and a date, and choose how the edges are finished.</p>
+        <p class="pg-cat-note">4 original templates — every word, photo, font and colour can be changed. <a class="link-accent" href="/pufleg-shop/gallery/?type=photo-canvas">Browse all templates <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </header>
+    <div class="pg-grid pg-product-grid">
+      
+        <a href="/pufleg-shop/product/photo-canvas-full/" class="pg-product-card">
+          <div class="pg-product-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Full Bleed Photo Canvas"><defs><radialGradient id="pf3il" cx=".3" cy=".05" r=".95"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><filter id="pf3is" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs><rect x="0" y="0" width="300" height="300" fill="#EFE8DD"/><rect x="0" y="0" width="300" height="300" fill="url(#pf3il)"/><rect x="0" y="262" width="300" height="38" fill="#ddd1c3"/><rect x="65" y="76" width="176" height="132" fill="#000" opacity=".22" filter="url(#pf3is)"/><svg x="62" y="70" width="176" height="132" viewBox="0 0 400 300" preserveAspectRatio="none"><rect x="0" y="0" width="400" height="300" fill="#1B1B1F"/><clipPath id="pf3hx1"><rect x="0" y="0" width="400" height="300"/></clipPath><g clip-path="url(#pf3hx1)"><rect x="0" y="0" width="400" height="300" fill="#F7D9C4"/><circle cx="280" cy="96" r="36" fill="#FF8E72"/><path d="M0 186 Q100 132 200 180 T400 165 V300 H0Z" fill="#E9A98B"/><path d="M0 228 Q100 186 200 225 T400 210 V300 H0Z" fill="#2E6E6E"/><path d="M0 270 Q100 240 200 270 T400 258 V300 H0Z" fill="#0F4C5C"/><path d="M104 78 q9 -9 18 0 q9 -9 18 0 M158 60 q7.2 -7.2 14.4 0 q7.2 -7.2 14.4 0" fill="none" stroke="#0F4C5C" stroke-width="2.4" opacity=".55"/></g></svg></svg><span class="pg-badge">Best seller</span></div>
+          <div class="pg-product-body"><b>Full Bleed Photo Canvas</b><span class="pg-price">From €39</span></div>
+        </a>
+        <a href="/pufleg-shop/product/photo-canvas-gallery/" class="pg-product-card">
+          <div class="pg-product-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Gallery Caption Photo Canvas"><defs><radialGradient id="pf3kl" cx=".3" cy=".05" r=".95"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><filter id="pf3ks" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs><rect x="0" y="0" width="300" height="300" fill="#EFE8DD"/><rect x="0" y="0" width="300" height="300" fill="url(#pf3kl)"/><rect x="0" y="262" width="300" height="38" fill="#ddd1c3"/><rect x="65" y="76" width="176" height="132" fill="#000" opacity=".22" filter="url(#pf3ks)"/><svg x="62" y="70" width="176" height="132" viewBox="0 0 400 300" preserveAspectRatio="none"><rect x="0" y="0" width="400" height="300" fill="#FAF7F2"/><rect x="34" y="24" width="336" height="213" fill="#000" opacity=".06"/><clipPath id="pf3jx1"><rect x="32" y="21" width="336" height="213"/></clipPath><g clip-path="url(#pf3jx1)"><rect x="32" y="21" width="336" height="213" fill="#F7D9C4"/><circle cx="267.2" cy="89.2" r="25.6" fill="#FF8E72"/><path d="M32 153.1 Q116 114.7 200 148.8 T368 138.2 V234 H32Z" fill="#E9A98B"/><path d="M32 182.9 Q116 153.1 200 180.8 T368 170.1 V234 H32Z" fill="#2E6E6E"/><path d="M32 212.7 Q116 191.4 200 212.7 T368 204.2 V234 H32Z" fill="#0F4C5C"/><path d="M119.4 76.4 q6.4 -6.4 12.8 0 q6.4 -6.4 12.8 0 M157.7 63.6 q5.1 -5.1 10.2 0 q5.1 -5.1 10.2 0" fill="none" stroke="#0F4C5C" stroke-width="1.7" opacity=".55"/></g><text x="200" y="259.5" font-family="'DM Serif Display', Georgia, serif" font-size="20.7" fill="#1B1B1F" text-anchor="middle">Summer in Porto</text><text x="200" y="277.5" font-family="Inter, Arial, sans-serif" font-size="7.9" fill="#6B6F73" text-anchor="middle" letter-spacing="2.4">14 AUGUST 2024</text></svg></svg></div>
+          <div class="pg-product-body"><b>Gallery Caption Photo Canvas</b><span class="pg-price">From €39</span></div>
+        </a>
+        <a href="/pufleg-shop/product/photo-canvas-instant/" class="pg-product-card">
+          <div class="pg-product-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Instant Snap Photo Canvas"><defs><radialGradient id="pf3ml" cx=".3" cy=".05" r=".95"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><filter id="pf3ms" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs><rect x="0" y="0" width="300" height="300" fill="#EFE8DD"/><rect x="0" y="0" width="300" height="300" fill="url(#pf3ml)"/><rect x="0" y="262" width="300" height="38" fill="#ddd1c3"/><rect x="65" y="76" width="176" height="132" fill="#000" opacity=".22" filter="url(#pf3ms)"/><svg x="62" y="70" width="176" height="132" viewBox="0 0 400 300" preserveAspectRatio="none"><rect x="0" y="0" width="400" height="300" fill="#E8D5C4"/><rect x="51" y="21.5" width="304" height="255" fill="#000" opacity=".1"/><rect x="48" y="16.5" width="304" height="255" fill="#FFFFFF"/><clipPath id="pf3lx1"><rect x="68" y="27" width="264" height="186"/></clipPath><g clip-path="url(#pf3lx1)"><rect x="68" y="27" width="264" height="186" fill="#D5E6E3"/><circle cx="252.8" cy="86.5" r="22.3" fill="#FFC25A"/><path d="M68 142.3 Q134 108.8 200 138.6 T332 129.3 V213 H68Z" fill="#9CC0A8"/><path d="M68 168.4 Q134 142.3 200 166.5 T332 157.2 V213 H68Z" fill="#5E8B6A"/><path d="M68 194.4 Q134 175.8 200 194.4 T332 187 V213 H68Z" fill="#2E5E4A"/><path d="M136.6 75.4 q5.6 -5.6 11.2 0 q5.6 -5.6 11.2 0 M170.1 64.2 q4.5 -4.5 8.9 0 q4.5 -4.5 8.9 0" fill="none" stroke="#2E5E4A" stroke-width="1.5" opacity=".55"/></g><rect x="170" y="8.5" width="60" height="18" fill="#FF6B5A" opacity=".75" transform="rotate(-4 200 16.5)"/><text x="200" y="240" font-family="Caveat, cursive" font-size="27" fill="#1B1B1F" text-anchor="middle">Best day ever</text><text x="200" y="258" font-family="Caveat, cursive" font-size="15.9" fill="#6B6F73" text-anchor="middle">02.07.2023</text></svg></svg></div>
+          <div class="pg-product-body"><b>Instant Snap Photo Canvas</b><span class="pg-price">From €39</span></div>
+        </a>
+        <a href="/pufleg-shop/product/photo-canvas-arch/" class="pg-product-card">
+          <div class="pg-product-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Sunlit Arch Photo Canvas"><defs><radialGradient id="pf3ol" cx=".3" cy=".05" r=".95"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient><filter id="pf3os" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs><rect x="0" y="0" width="300" height="300" fill="#EFE8DD"/><rect x="0" y="0" width="300" height="300" fill="url(#pf3ol)"/><rect x="0" y="262" width="300" height="38" fill="#ddd1c3"/><rect x="65" y="76" width="176" height="132" fill="#000" opacity=".22" filter="url(#pf3os)"/><svg x="62" y="70" width="176" height="132" viewBox="0 0 400 300" preserveAspectRatio="none"><rect x="0" y="0" width="400" height="300" fill="#F3E6D8"/><circle cx="264.8" cy="57.5" r="45" fill="#FF6B5A"/><clipPath id="pf3nx1"><path d="M128 210 V96 A72 72 0 0 1 272 96 V210 Z"/></clipPath><g clip-path="url(#pf3nx1)"><rect x="128" y="24" width="144" height="186" fill="#F3E2EE"/><circle cx="228.8" cy="83.5" r="17.3" fill="#FF6B5A"/><path d="M128 139.3 Q164 105.8 200 135.6 T272 126.3 V210 H128Z" fill="#D6B4C8"/><path d="M128 165.4 Q164 139.3 200 163.5 T272 154.2 V210 H128Z" fill="#B07D4F"/><path d="M128 191.4 Q164 172.8 200 191.4 T272 184 V210 H128Z" fill="#6E4B3A"/><path d="M165.4 72.4 q4.3 -4.3 8.6 0 q4.3 -4.3 8.6 0 M191.4 63.7 q3.5 -3.5 6.9 0 q3.5 -3.5 6.9 0" fill="none" stroke="#6E4B3A" stroke-width="1.2" opacity=".55"/></g><path d="M122 216 V96 A78 78 0 0 1 278 96 V216 Z" fill="none" stroke="#0F4C5C" stroke-width="1.2"/><text x="200" y="246" font-family="'Playfair Display', Georgia, serif" font-size="22.2" fill="#0F4C5C" text-anchor="middle">Our little family</text><text x="200" y="265.5" font-family="Montserrat, Arial, sans-serif" font-size="7.9" fill="#0F4C5C" text-anchor="middle" letter-spacing="2.4">XXI · V · MMXXII</text></svg></svg></div>
+          <div class="pg-product-body"><b>Sunlit Arch Photo Canvas</b><span class="pg-price">From €39</span></div>
+        </a>
+    </div>
+    <div class="pg-cat-other">
+      <h2>More to make</h2>
+      <div class="pg-chip-row">
+        <a class="pg-chip" href="/pufleg-shop/category/song-lyrics/">Song Lyrics Print</a><a class="pg-chip" href="/pufleg-shop/category/star-map/">Star Map</a><a class="pg-chip" href="/pufleg-shop/category/custom-map/">Custom Map</a><a class="pg-chip" href="/pufleg-shop/category/photo-collage/">Photo Collage</a><a class="pg-chip" href="/pufleg-shop/category/soundwave/">Voice & Soundwave</a><a class="pg-chip" href="/pufleg-shop/category/pet-portrait/">Pet Portrait</a><a class="pg-chip" href="/pufleg-shop/category/ready-made/">Ready-Made Wall Art</a>
+        <a class="pg-chip" href="/pufleg-shop/gallery/">All templates</a>
+      </div>
+    </div>
+  </div>
+</section></main>
+
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="ft-brand">
+      <a class="pg-logo" href="/pufleg-shop/" aria-label="pufleg home"><span class="pg-logo-word">pufleg</span><span class="pg-logo-dot" aria-hidden="true"></span></a>
+      <p>Personalized wall art you design yourself — photo canvases, song lyrics, star maps, pet portraits and more, printed and shipped to your door.</p>
+    </div>
+    
+    <div class="ft-col">
+      <h4>SHOP</h4>
+      <ul><li><a href="/pufleg-shop/category/photo-canvas/">Photo Canvas</a></li><li><a href="/pufleg-shop/category/song-lyrics/">Song Lyrics Print</a></li><li><a href="/pufleg-shop/category/star-map/">Star Map</a></li><li><a href="/pufleg-shop/category/custom-map/">Custom Map</a></li><li><a href="/pufleg-shop/category/photo-collage/">Photo Collage</a></li><li><a href="/pufleg-shop/category/soundwave/">Voice & Soundwave</a></li><li><a href="/pufleg-shop/category/pet-portrait/">Pet Portrait</a></li><li><a href="/pufleg-shop/category/ready-made/">Ready-Made Wall Art</a></li><li><a href="/pufleg-shop/gallery/">Templates</a></li></ul>
+    </div>
+    <div class="ft-col">
+      <h4>HELP</h4>
+      <ul><li><a href="/pufleg-shop/pages/faq/">FAQ</a></li><li><a href="/pufleg-shop/pages/shipping-information/">Shipping & returns</a></li><li><a href="/pufleg-shop/pages/contact/">Contact</a></li><li><a href="/pufleg-shop/account/">Track your order</a></li></ul>
+    </div>
+    <div class="ft-col">
+      <h4>COMPANY</h4>
+      <ul><li><a href="/pufleg-shop/pages/about/">About</a></li><li><a href="/pufleg-shop/pages/privacy/">Privacy policy</a></li><li><a href="/pufleg-shop/pages/terms/">Terms & conditions</a></li></ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 pufleg. Original designs — made to order and shipped worldwide.</p>
+    <div class="ft-social"><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a></div>
+  </div>
+</footer>
+<script src="/pufleg-shop/assets/app.js" defer></script>
+<script src="/pufleg-shop/assets/pf-core.js" defer></script>
+<script src="/pufleg-shop/assets/pufleg.js" defer></script>
+
+</body>
+</html>

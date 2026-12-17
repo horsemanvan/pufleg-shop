@@ -3,87 +3,61 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Checkout | Pufleg</title>
+<title>Checkout | pufleg</title>
 <meta name="description" content="Enter your delivery details and review your Pufleg order. Secure payments are coming soon." />
 <link rel="icon" href="/pufleg-shop/assets/favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Caveat:wght@400;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Great+Vibes&amp;family=Inter:wght@400;500;600;700;800&amp;family=Lora:wght@400;600&amp;family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@400;600;700&amp;display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/pufleg-shop/assets/styles.css" />
+<link rel="stylesheet" href="/pufleg-shop/assets/pufleg.css" />
+<link rel="stylesheet" href="/pufleg-shop/assets/pf-ui.css" />
 </head>
-<body class="pf page-checkout">
+<body class="pg page-checkout">
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="announcement"><span>Free delivery over €50 · Printed &amp; shipped in a few days</span></div>
+<div class="announcement"><span>Free preview before you pay · Free delivery over €50 · Ships in 3–5 days</span></div>
 <header class="site-header" data-header>
   <div class="header-main">
-    <a class="pf-logo" href="/pufleg-shop/" aria-label="Pufleg home"><span class="pf-logo-mark" aria-hidden="true"></span><span class="pf-logo-word">Pufleg</span></a>
-    <form class="search" role="search" action="#">
-      <button type="submit" class="search-btn" aria-label="Submit search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></button>
-      <input type="search" class="search-input" placeholder="Search canvas, mugs, posters…" aria-label="Search store" />
-    </form>
+    <a class="pg-logo" href="/pufleg-shop/" aria-label="pufleg home"><span class="pg-logo-word">pufleg</span><span class="pg-logo-dot" aria-hidden="true"></span></a>
     <div class="header-actions">
       <div class="action-wrap">
         <button class="action" type="button" data-help-btn aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg><span>Help</span></button>
         
 <div class="help-menu" data-help-menu hidden>
   <a href="#" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="m4 7 8 4 8-4"/><path d="M12 11v10"/></svg><span>Track your order</span></a>
-  <a href="/pufleg-shop/pages/shipping-information/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg><span>Shipping &amp; delivery</span></a>
-  <a href="#" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3 5 6v5c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Returns &amp; guarantee</span></a>
-  <a href="#" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 6h16v10H9l-4 3V6z"/></svg><span>Contact us</span></a>
+  <a href="/pufleg-shop/pages/shipping-information/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg><span>Shipping &amp; returns</span></a>
+  <a href="/pufleg-shop/pages/faq/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg><span>FAQ</span></a>
+  <a href="/pufleg-shop/pages/contact/" class="help-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 6h16v10H9l-4 3V6z"/></svg><span>Contact us</span></a>
 </div>
       </div>
       <a href="/pufleg-shop/account/" class="action"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg><span>Account</span></a>
-      <a href="/pufleg-shop/pages/saved/" class="action"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg><span>Saved</span></a>
+      <a href="/pufleg-shop/pages/saved/" class="action"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg><span>Saved designs</span></a>
       <a href="/pufleg-shop/cart/" class="action action-cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Cart</span><b class="cart-count" data-cart-count hidden>0</b></a>
     </div>
     <div class="header-actions-mobile">
-      <button class="icon-btn" type="button" data-m-search aria-label="Search" aria-haspopup="menu" aria-expanded="false" aria-controls="search-panel"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></button>
       <a href="/pufleg-shop/pages/saved/" class="icon-btn" aria-label="Saved"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></a>
-      <a href="/pufleg-shop/cart/" class="icon-btn" aria-label="Cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></a>
+      <a href="/pufleg-shop/cart/" class="icon-btn" aria-label="Cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b class="cart-count cart-count-m" data-cart-count hidden>0</b></a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="menu" aria-expanded="false" aria-controls="m-drawer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-    <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Menu" aria-haspopup="menu" aria-expanded="false" aria-controls="m-drawer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
-  <nav class="site-nav"><div class="nav-inner pf-nav"><a class="pf-nav-link" href="/pufleg-shop/category/canvas-prints/">Canvas Prints</a><a class="pf-nav-link" href="/pufleg-shop/category/framed-prints/">Framed Prints</a><a class="pf-nav-link" href="/pufleg-shop/category/posters/">Posters</a><a class="pf-nav-link" href="/pufleg-shop/category/photo-mugs/">Photo Mugs</a><a class="pf-nav-link" href="/pufleg-shop/category/photo-books/">Photo Books</a><a class="pf-nav-link" href="/pufleg-shop/category/greeting-cards/">Greeting Cards</a><a class="pf-nav-link pf-nav-cta" href="/pufleg-shop/customize/">Start designing <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></nav>
+  <nav class="site-nav pg-navrow" aria-label="Products"><div class="container pg-nav"><a class="pg-nav-link" href="/pufleg-shop/category/photo-canvas/">Photo canvas</a><a class="pg-nav-link" href="/pufleg-shop/category/song-lyrics/">Song lyrics</a><a class="pg-nav-link" href="/pufleg-shop/category/star-map/">Star maps</a><a class="pg-nav-link" href="/pufleg-shop/category/custom-map/">City maps</a><a class="pg-nav-link" href="/pufleg-shop/category/photo-collage/">Collages</a><a class="pg-nav-link" href="/pufleg-shop/category/soundwave/">Soundwaves</a><a class="pg-nav-link" href="/pufleg-shop/category/pet-portrait/">Pets</a><a class="pg-nav-link" href="/pufleg-shop/category/ready-made/">Ready-made</a><a class="pg-nav-link pg-nav-strong" href="/pufleg-shop/gallery/">Templates</a></div></nav>
 </header>
-
-<div class="search-overlay" id="search-panel" role="dialog" aria-modal="true" aria-label="Search" data-search-panel hidden>
-  <div class="search-overlay-inner">
-    <div class="search-overlay-top">
-      <h2 class="sr-only">Search</h2>
-      <form class="search" role="search" action="#">
-        <button type="submit" class="search-btn" aria-label="Submit search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></button>
-        <input type="search" class="search-input" placeholder="Search canvas, mugs, posters…" aria-label="Search store" data-search-input />
-      </form>
-      <button class="icon-btn" type="button" data-search-close aria-label="Close search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    </div>
-    <p class="search-hint">Try “canvas”, “mug” or “poster”.</p>
-  </div>
-</div>
 
 <div class="m-drawer" id="m-drawer" role="dialog" aria-modal="true" aria-label="Menu" data-drawer hidden>
   <div class="m-drawer-backdrop" data-drawer-close></div>
   <div class="m-drawer-panel">
     <div class="m-drawer-top">
       <button class="icon-btn" type="button" data-drawer-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-      <a class="pf-logo" href="/pufleg-shop/" aria-label="Pufleg home"><span class="pf-logo-mark" aria-hidden="true"></span><span class="pf-logo-word">Pufleg</span></a>
-      <div class="m-drawer-top-actions">
-        <a href="/pufleg-shop/pages/saved/" class="icon-btn" aria-label="Saved"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></a>
-        <a href="/pufleg-shop/cart/" class="icon-btn" aria-label="Cart"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 7h12l-1 12H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></a>
-      </div>
+      <a class="pg-logo" href="/pufleg-shop/" aria-label="pufleg home"><span class="pg-logo-word">pufleg</span><span class="pg-logo-dot" aria-hidden="true"></span></a>
     </div>
-    <form class="search m-search" role="search" action="#">
-      <button type="submit" class="search-btn" aria-label="Submit search"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></button>
-      <input type="search" class="search-input" placeholder="Search canvas, mugs, posters…" />
-    </form>
     <div class="m-nav">
-      <a class="m-nav-link" href="/pufleg-shop/category/canvas-prints/">Canvas Prints</a><a class="m-nav-link" href="/pufleg-shop/category/framed-prints/">Framed Prints</a><a class="m-nav-link" href="/pufleg-shop/category/posters/">Posters</a><a class="m-nav-link" href="/pufleg-shop/category/photo-mugs/">Photo Mugs</a><a class="m-nav-link" href="/pufleg-shop/category/photo-books/">Photo Books</a><a class="m-nav-link" href="/pufleg-shop/category/greeting-cards/">Greeting Cards</a>
-      <a class="m-nav-link m-nav-cta" href="/pufleg-shop/customize/">Start designing</a>
+      <a class="m-nav-link" href="/pufleg-shop/category/photo-canvas/">Photo canvas</a><a class="m-nav-link" href="/pufleg-shop/category/song-lyrics/">Song lyrics</a><a class="m-nav-link" href="/pufleg-shop/category/star-map/">Star maps</a><a class="m-nav-link" href="/pufleg-shop/category/custom-map/">City maps</a><a class="m-nav-link" href="/pufleg-shop/category/photo-collage/">Collages</a><a class="m-nav-link" href="/pufleg-shop/category/soundwave/">Soundwaves</a><a class="m-nav-link" href="/pufleg-shop/category/pet-portrait/">Pets</a><a class="m-nav-link" href="/pufleg-shop/category/ready-made/">Ready-made</a><a class="m-nav-link" href="/pufleg-shop/gallery/">Templates</a>
     </div>
     <div class="m-drawer-foot">
-      <a href="#" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="m4 7 8 4 8-4"/><path d="M12 11v10"/></svg><span>Track your order</span></a>
-      <a href="#" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg><span>Help &amp; contact</span></a>
-      <a href="/pufleg-shop/account/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg><span>Sign in</span></a>
+      <a href="/pufleg-shop/account/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg><span>Account</span></a>
+      <a href="/pufleg-shop/pages/saved/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20s-7-4.6-7-9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg><span>Saved</span></a>
+      <a href="/pufleg-shop/pages/contact/" class="m-foot-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 6h16v10H9l-4 3V6z"/></svg><span>Help &amp; contact</span></a>
     </div>
   </div>
 </div>
@@ -137,36 +111,16 @@
   </div>
 </section></main>
 
-<section class="newsletter">
-  <div class="container newsletter-inner">
-    <div class="newsletter-copy">
-      <h2>Get 10% off your first order</h2>
-      <p>Join the Pufleg list for new products, seasonal ideas and the occasional treat.</p>
-    </div>
-    <form class="newsletter-form" action="#">
-      <label for="nl-email">Email address</label>
-      <div class="nl-field">
-        <input id="nl-email" type="email" placeholder="you@example.com" />
-        <button type="submit" class="btn btn-accent">Get 10% off</button>
-      </div>
-      <small>No spam. Unsubscribe anytime.</small>
-    </form>
-  </div>
-</section>
 <footer class="site-footer">
   <div class="container footer-top">
     <div class="ft-brand">
-      <a class="pf-logo" href="/pufleg-shop/" aria-label="Pufleg home"><span class="pf-logo-mark" aria-hidden="true"></span><span class="pf-logo-word">Pufleg</span></a>
-      <p>Upload a photo, make it yours, and we print and ship it. Canvas, framed prints, mugs, books and more.</p>
+      <a class="pg-logo" href="/pufleg-shop/" aria-label="pufleg home"><span class="pg-logo-word">pufleg</span><span class="pg-logo-dot" aria-hidden="true"></span></a>
+      <p>Personalized wall art you design yourself — photo canvases, song lyrics, star maps, pet portraits and more, printed and shipped to your door.</p>
     </div>
     
     <div class="ft-col">
       <h4>SHOP</h4>
-      <ul><li><a href="/pufleg-shop/category/canvas-prints/">Canvas Prints</a></li><li><a href="/pufleg-shop/category/framed-prints/">Framed Prints</a></li><li><a href="/pufleg-shop/category/posters/">Posters</a></li><li><a href="/pufleg-shop/category/photo-mugs/">Photo Mugs</a></li><li><a href="/pufleg-shop/category/photo-books/">Photo Books</a></li><li><a href="/pufleg-shop/category/greeting-cards/">Greeting Cards</a></li></ul>
-    </div>
-    <div class="ft-col">
-      <h4>STUDIO</h4>
-      <ul><li><a href="/pufleg-shop/customize/">Start designing</a></li><li><a href="/pufleg-shop/templates/">Templates</a></li><li><a href="/pufleg-shop/pages/saved/">Saved</a></li><li><a href="/pufleg-shop/cart/">Your cart</a></li></ul>
+      <ul><li><a href="/pufleg-shop/category/photo-canvas/">Photo Canvas</a></li><li><a href="/pufleg-shop/category/song-lyrics/">Song Lyrics Print</a></li><li><a href="/pufleg-shop/category/star-map/">Star Map</a></li><li><a href="/pufleg-shop/category/custom-map/">Custom Map</a></li><li><a href="/pufleg-shop/category/photo-collage/">Photo Collage</a></li><li><a href="/pufleg-shop/category/soundwave/">Voice & Soundwave</a></li><li><a href="/pufleg-shop/category/pet-portrait/">Pet Portrait</a></li><li><a href="/pufleg-shop/category/ready-made/">Ready-Made Wall Art</a></li><li><a href="/pufleg-shop/gallery/">Templates</a></li></ul>
     </div>
     <div class="ft-col">
       <h4>HELP</h4>
@@ -174,19 +128,17 @@
     </div>
     <div class="ft-col">
       <h4>COMPANY</h4>
-      <ul><li><a href="/pufleg-shop/pages/about/">About Pufleg</a></li><li><a href="/pufleg-shop/pages/privacy/">Privacy policy</a></li><li><a href="/pufleg-shop/pages/terms/">Terms & conditions</a></li></ul>
+      <ul><li><a href="/pufleg-shop/pages/about/">About</a></li><li><a href="/pufleg-shop/pages/privacy/">Privacy policy</a></li><li><a href="/pufleg-shop/pages/terms/">Terms & conditions</a></li></ul>
     </div>
   </div>
   <div class="container footer-bottom">
-    <p>© 2026 Pufleg. Original designs — made to order and shipped worldwide.</p>
-    <div class="ft-social">
-      <a href="#" aria-label="Instagram">Instagram</a>
-      <a href="#" aria-label="Pinterest">Pinterest</a>
-      <a href="#" aria-label="TikTok">TikTok</a>
-    </div>
+    <p>© 2026 pufleg. Original designs — made to order and shipped worldwide.</p>
+    <div class="ft-social"><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a></div>
   </div>
 </footer>
-<button class="help-fab" type="button"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 6h16v10H9l-4 3V6z"/></svg><span>Help</span></button>
 <script src="/pufleg-shop/assets/app.js" defer></script>
+<script src="/pufleg-shop/assets/pf-core.js" defer></script>
+<script src="/pufleg-shop/assets/pufleg.js" defer></script>
+
 </body>
 </html>

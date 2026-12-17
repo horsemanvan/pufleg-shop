@@ -406,7 +406,7 @@
       var coMain = $('[data-co-main]'); if (coMain) coMain.hidden = true;
     } else {
       coSummary.innerHTML = ccart.map(function (it) {
-        return '<div class="co-line"><span class="co-line-name">' + it.name + ' <small>×' + (it.qty || 1) + '</small><br><em>' + (it.size || '') + '</em></span><span class="co-line-price">' + euro((it.price || 0) * (it.qty || 1)) + '</span></div>';
+        return '<div class="co-line"><span class="co-line-name">' + it.name + ' <small>×' + (it.qty || 1) + '</small><br><em>' + (it.sizeLabel || it.size || '') + '</em></span><span class="co-line-price">' + euro((it.price || 0) * (it.qty || 1)) + '</span></div>';
       }).join('');
       var ct = cartTotals(ccart);
       var cs = $('[data-co-subtotal]'); if (cs) cs.textContent = euro(ct.sub);
