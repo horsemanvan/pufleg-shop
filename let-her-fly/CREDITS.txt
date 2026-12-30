@@ -1,0 +1,8 @@
+Let her fly, a little game by Pufleg
+
+Music: an original waltz written for this game.
+Piano sounds: Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0 (creativecommons.org/licenses/by/3.0), edited.
+Cello sounds: tonejs-instruments by N. Brosowsky, CC BY 3.0, edited.
+Earth pictures: NASA Blue Marble and Black Marble.
+3D: three.js, MIT licence.
+Fonts: Cormorant and Jost, SIL Open Font License.
