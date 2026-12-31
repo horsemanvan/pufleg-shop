@@ -38,8 +38,8 @@ small a{color:inherit}small{display:block;margin-top:14px;font-size:14px;color:#
 .heart{position:relative;width:min(400px,88vw,58vh)}.heart canvas{display:block;width:100%}
 .heart label{position:absolute;top:8%;bottom:22%;width:46%;cursor:pointer;display:grid;place-items:center}.heart label:first-of-type{left:4%}.heart label:last-of-type{right:4%}
 .heart input{position:absolute;opacity:0;width:1px;height:1px}.heart span{font-size:17px;line-height:1.25;padding:8px;border-radius:12px}
-#story{position:absolute;inset:0;max-width:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;padding:0 24px 26px;background:linear-gradient(#0b040800 52%,#0b0408d9 84%);pointer-events:auto;cursor:pointer}
-#story p{font:500 26px/1.28 Cormorant,Georgia,serif;max-width:21em;min-height:5.1em;display:flex;align-items:flex-end;justify-content:center}#story p span{animation:up2 .9s both}@keyframes up2{from{opacity:0;transform:translateY(12px)}}
+#story{position:absolute;inset:0;max-width:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;padding:0 24px 26px;background:linear-gradient(#0b040800 46%,#0b0408c7 74%,#0b0408f0);pointer-events:auto;cursor:pointer}
+#story p{text-shadow:0 1px 18px #0b0408;font:500 27px/1.26 Cormorant,Georgia,serif;max-width:21em;min-height:5.1em;display:flex;align-items:flex-end;justify-content:center}#story p span{animation:up2 .9s both}@keyframes up2{from{opacity:0;transform:translateY(12px)}}
 #dots{display:flex;gap:6px}#dots i{width:22px;height:3px;border-radius:2px;background:#fff4e255}#dots i.on{background:#ffdca3}#skip{position:absolute;left:12px;top:12px;width:auto;min-height:44px;margin:0;padding:0 18px;background:#0b0408aa;font-size:16px}
 #veil{position:fixed;inset:0;max-width:none;background:#fff1cf;opacity:0;transition:opacity .7s}#veil.on{opacity:1}
 #tell{all:unset;cursor:pointer;text-decoration:underline;pointer-events:auto}
@@ -57,7 +57,7 @@ small a{color:inherit}small{display:block;margin-top:14px;font-size:14px;color:#
 <div id="card" class="off"><img id="pic" alt="Your result as a picture"><button id="send">Share the picture</button><div class="net"><a class="go" id="fb" target="_blank" rel="noopener">Facebook</a><a class="go" id="rd" target="_blank" rel="noopener">Reddit</a><a class="go" id="wa" target="_blank" rel="noopener">WhatsApp</a><a class="go" id="xx" target="_blank" rel="noopener">X</a></div><button id="copy" class="plain">Copy the words</button><button id="close" class="plain">Back to them</button></div>
 </main>
 <script type="module">
-import * as THREE from 'three';import {buildLadybug,loveHeartTexture} from './ladybug.js';import {makeStory,LINES} from './story.js';
+import * as THREE from 'three';import {buildLadybug,loveHeartTexture} from './ladybug.js';import {makeStory,LINES} from './story.js?v=2';
 const $=i=>document.getElementById(i),V=THREE.Vector3,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,FLY=calm?6000:20000;
 const HOME=['The Atlas Mountains',-6.5,31.6];
 // name, longitude, latitude. Add a line to add a place.
@@ -236,10 +236,10 @@ $('mute').onclick=()=>{quiet=!quiet;$('mute').setAttribute('aria-pressed',quiet)
 let tale3=null;const line=()=>{const b=tale3.beat,e=$('story').querySelector('p');e.innerHTML='<span></span>';e.firstChild.textContent=LINES[b];$('dots').innerHTML=LINES.map((_,i)=>`<i class="${i<=b?'on':''}"></i>`).join('');$('open').textContent=b==LINES.length-1?'Let her fly':'Next';if(b==1)wet();if(b>1&&rainG)rainG.gain.setTargetAtTime(0,AC.currentTime,.9);if(b==2)[587.3,740,880,1174.7,1480].forEach((f,i)=>note(f,.4+i*.22,.07,2.6))};
 // soft rain, made here from noise
 let rainG=null;function wet(){if(!AC||quiet||rainG)return;const n=AC.sampleRate*2,b=AC.createBuffer(1,n,AC.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(Math.random()<.002?3:.5);const s=AC.createBufferSource(),f=AC.createBiquadFilter();s.buffer=b;s.loop=true;f.type='bandpass';f.frequency.value=2600;f.Q.value=.35;rainG=AC.createGain();rainG.gain.value=0;rainG.gain.setTargetAtTime(.07,AC.currentTime,.8);s.connect(f).connect(rainG).connect(AC.destination);s.start()}
-function openStory(){const b=buildLadybug({female:true});tale3=makeStory(b,glow,{get x(){return px},get y(){return py}});['intro','foot'].forEach(i=>$(i).hidden=true);$('says').classList.add('off');$('say').classList.remove('on');$('story').hidden=false;line();song.volume=.45}
-function closeStory(){if(!tale3)return;$('veil').classList.add('on');setTimeout(()=>{tale3=null;$('story').hidden=true;['intro','foot'].forEach(i=>$(i).hidden=false);if(mode=='done')$('says').classList.remove('off');$('veil').classList.remove('on');song.volume=.75;if(rainG)rainG.gain.setTargetAtTime(0,AC.currentTime,.3);lastTouch=performance.now();if(mode=='idle')setTimeout(()=>feel('hop','Hello. Hold the button and make a wish.'),900)},calm?0:750);try{localStorage.lhfStory=1}catch{}}
+function openStory(){const b=buildLadybug();tale3=makeStory(b,glow,{get x(){return px},get y(){return py}},R);['intro','foot'].forEach(i=>$(i).hidden=true);$('says').classList.add('off');$('say').classList.remove('on');$('story').hidden=false;line();song.volume=.45}
+function closeStory(){if(!tale3)return;$('veil').classList.add('on');setTimeout(()=>{tale3.stop();tale3=null;$('story').hidden=true;['intro','foot'].forEach(i=>$(i).hidden=false);if(mode=='done')$('says').classList.remove('off');$('veil').classList.remove('on');song.volume=.75;if(rainG)rainG.gain.setTargetAtTime(0,AC.currentTime,.3);lastTouch=performance.now();if(mode=='idle')setTimeout(()=>feel('hop','Hello. Hold the button and make a wish.'),900)},calm?0:750);try{localStorage.lhfFilm=1}catch{}}
 const wake=()=>{try{AC??=new AudioContext;AC.resume()}catch{}tune()};
-$('open').onclick=e=>{e.stopPropagation();wake();if(tale3.beat==LINES.length-1){chime();tale3.leave(performance.now(),closeStory)}else{tale3.next(performance.now());line()}};$('story').onclick=()=>$('open').click();$('skip').onclick=e=>{e.stopPropagation();wake();closeStory()};$('tell').onclick=()=>{wake();openStory()};
-let seen=0;try{seen=localStorage.lhfStory}catch{}if(!seen)openStory();
+$('open').onclick=e=>{e.stopPropagation();wake();tale3.wake();if(tale3.beat==LINES.length-1){chime();tale3.leave(performance.now(),closeStory)}else{tale3.next(performance.now());line()}};$('story').onclick=()=>$('open').click();$('skip').onclick=e=>{e.stopPropagation();wake();closeStory()};$('tell').onclick=()=>{wake();openStory()};
+let seen=0;try{seen=localStorage.lhfFilm}catch{}if(!seen)openStory();
 window.__g={story:()=>tale3,song,love,state:()=>mode,orbs:()=>orbs.map(o=>o.userData),aim:x=>aim=x,got:()=>got,e:()=>ease((performance.now()-t0)/FLY)};requestAnimationFrame(frame);
 </script></body></html>
