@@ -1,0 +1,7 @@
+XO, my love, a little game by Pufleg
+
+Music: an original waltz written for this game.
+Piano sounds: Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0 (creativecommons.org/licenses/by/3.0), edited.
+Cello sounds: tonejs-instruments by N. Brosowsky, CC BY 3.0, edited.
+3D: three.js, MIT licence.
+Fonts: Cormorant, Jost and La Belle Aurore, SIL Open Font License.

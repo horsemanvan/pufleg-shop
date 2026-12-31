@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>XO, my love</title>
+<meta name="claude:search" content="Noughts and crosses (tic tac toe) played on a love letter in 3D. X is a kiss, O is a hug, and two ladybugs draw them. Challenge someone by link, share one phone, or play Lalla Mighran. Whoever loses finds a note: your love is still waiting for you.">
+<meta name="description" content="X is a kiss, O is a hug. Play noughts and crosses on a love letter with someone you like. Whoever loses finds a note.">
+<link rel="canonical" href="https://horsemanvan.github.io/pufleg-shop/xo/"><meta property="og:type" content="website"><meta property="og:url" content="https://horsemanvan.github.io/pufleg-shop/xo/"><meta property="og:title" content="XO, my love: someone sent you a kiss"><meta property="og:description" content="X is a kiss, O is a hug. It is your move. Whoever loses finds a note."><meta property="og:image" content="https://horsemanvan.github.io/pufleg-shop/xo/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500&family=La+Belle+Aurore&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;color-scheme:dark;background:#4a0f1c;color:#fff4e2;font:17px/1.45 Jost,system-ui,sans-serif;overflow:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:manipulation}
+#ui{position:fixed;left:0;right:0;bottom:0;max-height:100%;overflow:auto;padding:46px 20px 16px;background:linear-gradient(#2a060f00,#2a060fd9 46px,#2a060f)}
+#ui>*{max-width:440px;margin-inline:auto}
+section{display:grid;gap:10px;text-align:center}
+h1{font:600 44px/1 Cormorant,Georgia,serif;margin:0}p{margin:0;text-wrap:balance}
+#status{font:500 24px/1.2 Cormorant,Georgia,serif;min-height:1.2em}#sub{color:#f3cfc4;font-size:16px;min-height:1.45em}
+button,.go{display:inline-flex;align-items:center;justify-content:center;min-height:54px;width:100%;border:1px solid #ffdca3;border-radius:28px;background:linear-gradient(#c5273f,#8a1529);color:#fff;font:500 19px/1.2 Jost,sans-serif;padding:12px 20px;text-decoration:none;cursor:pointer}
+.plain{background:none;border-color:#ffdca377;min-height:46px;font-size:16.5px;padding:8px 14px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+input{width:100%;min-height:48px;border-radius:24px;border:1px solid #ffdca377;background:#fff4e2;color:#4a0f1c;font:17px Jost,sans-serif;text-align:center;padding:0 14px}input::placeholder{color:#8a5a5a}
+#stakes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#stakes button{width:auto;min-height:44px;font-size:16px;padding:6px 15px;background:none;border-color:#ffdca377}#stakes button[aria-pressed=true]{background:#fff4e2;color:#4a0f1c}
+small{display:block;font-size:14px;color:#e3b9ae;text-align:center;margin-top:10px}small a{color:inherit}
+#say{position:fixed;left:0;top:0;width:max-content;max-width:220px;padding:8px 15px;border-radius:18px;background:#4a0f1c;color:#fff4e2;font-size:16px;line-height:1.3;opacity:0;transition:opacity .25s;pointer-events:none}#say.on{opacity:1}#mute{position:fixed;right:12px;top:12px;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:#2a060fb0;border-color:#ffdca355}#mute[aria-pressed=true]{opacity:.6;text-decoration:line-through}
+#grid{position:fixed;inset:0;pointer-events:none}#grid button{all:unset;position:absolute;pointer-events:auto;cursor:pointer;border-radius:14px}#grid button:disabled{cursor:default}
+:focus-visible,#grid button:focus-visible{outline:3px solid #b51f38;outline-offset:-6px}#ui :focus-visible{outline-color:#ffdca3;outline-offset:2px}
+@media(min-width:900px) and (min-aspect-ratio:1/1){#ui{left:auto;right:0;top:0;width:44%;display:grid;align-content:center;background:linear-gradient(90deg,#2a060f00,#2a060fcc 30%);padding:24px 48px}#ui>*{width:100%}h1{font-size:64px}}
+[hidden]{display:none!important}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script></head>
+<body><canvas id="sky" aria-hidden="true"></canvas><div id="grid" role="group" aria-label="The board"></div>
+<button id="mute" aria-label="Sound on or off" aria-pressed="false">♪</button>
+<div id="say" role="status"></div><div id="ui">
+<section id="home"><h1>XO, my love</h1><p>X is a kiss, O is a hug. Tap a square to start. Whoever loses finds a note.</p><button id="toFriend">Challenge someone you like</button><div class="row"><button id="toBug" class="plain">Play the ladybug</button><button id="toTwo" class="plain">Two on this phone</button></div></section>
+<section id="setup" hidden><div class="row"><input id="na" maxlength="12" aria-label="Your name" placeholder="Your name" autocomplete="off"><input id="nb" maxlength="12" aria-label="Their name" placeholder="Their name" autocomplete="off"></div><p>The loser owes</p><div id="stakes"></div><button id="start">Write the letter</button><button id="back" class="plain">Back</button></section>
+<section id="play" hidden><p id="status" aria-live="polite"></p><p id="sub"></p>
+<div id="send" hidden><section><button id="share">Send it</button><div class="row"><a id="wa" class="go plain" target="_blank" rel="noopener">WhatsApp</a><button id="copy" class="plain">Copy the link</button></div></section></div>
+<div id="end" hidden><section><a id="find" class="go" href="../let-her-fly/">Find who is waiting for me</a><div class="row"><button id="again" class="plain">Play again</button><button id="pic" class="plain">Share the letter</button></div></section></div></section>
+<section id="card" hidden><img id="img" alt="Your letter as a picture" style="max-height:52vh;margin:auto;border-radius:10px"><button id="sendpic">Share the picture</button><button id="closepic" class="plain">Back to the letter</button></section>
+<small id="foot">A little game by <a href="https://www.etsy.com/shop/Pufleg" target="_blank" rel="noopener">Pufleg</a>. <a href="CREDITS.txt" target="_blank" rel="noopener">Credits</a></small>
+</div>
+<script type="module" src="game.js"></script></body></html>
